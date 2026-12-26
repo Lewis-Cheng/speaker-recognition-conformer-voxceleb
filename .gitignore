@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+myenv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Experiment / large artifacts
+wandb/
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+*.safetensors
+*.pkl
+*.h5
+*.hdf5
+*.zip
+*.tar.gz
+*.log
+
+# VoxCeleb1 dataset & outputs
+Dataset/
+Dataset.zip
+*.pt
+output*.csv
+model*.ckpt
